@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primer repositorio</title>
+</head>
+<body>
+    <header>
+        <h1>Bienvenido</h1>
+    </header>
+
+    <!-- Contenido principal -->
+    <div>
+        <h2>hola</h2>
+        <p>HYPERTEXT MARKUP LANGUAGE</p>
+        <p>lorem algo...</p>
+    </div>
+    <footer>
+        &copy; 2026 
+    </footer>
+
+</body>
+</html>
